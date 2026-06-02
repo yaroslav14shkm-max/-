@@ -1,0 +1,148 @@
+*{
+    padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+    background: linear-gradient(45deg,#62b3fa,#76d3c3,#799ce9);
+    background-size: 200% 200%;
+    background-attachment: fixed;
+    animation: gradientMove 10s ease infinite;
+}
+@keyframes gradientMove {
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position:100% 50% ;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+.box{
+    width: 1200px;
+    height: 1500px;
+    border: 1px solid ;
+    margin: 0 auto;
+}
+nav{
+    width: 1200px;
+    height: 70px;
+    background: white;
+    border-radius: 30px;
+    text-align: center;
+    margin: 0 auto;
+
+}
+.box5{
+    width: 50px;
+    height: 50px;
+    float: left;
+}
+.box55 h3{
+    float: left;
+    line-height: 70px;
+}
+nav img{
+    width: 40px;
+    height: 40px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.oo{
+    width: 1200px;
+    height: 500px;
+    background: white;
+    margin: 0 auto;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+a{
+    display: block;
+   padding: 5px 10px;
+    height: 27px;
+    border: 1px solid black;
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    float: right;
+    border-radius: 20px;
+    margin-left: 10px;
+    text-align: center;
+    margin-top: 15px;
+    margin-right: 10px;
+}
+h2{
+    
+}
+h1{
+    margin-left: 10px;
+}
+.gg{
+    color: blue;
+    border: 1px solid black;
+    background: rgb(131, 193, 250) ;
+}
+.ee{
+    width: 800px;
+    height: 90px;
+    background: rgb(227, 227, 251);
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    padding-top: 5px;
+    padding-left: 5px;
+    float: left;
+}
+h3{
+    margin-top: 5px;
+    margin-left: 10px;
+    color: rgb(71, 71, 253);
+}
+.er{
+    font-size: 30px;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+.ppp{
+    width: 820px;
+    height: 400px;
+
+    float: left;
+}
+.jk{
+    width: 350px;
+    height: 400px;
+    background: black;
+    float: right;
+    margin-right: 20px;
+}
+.oppo{
+    width: 380px;
+    height: 150px;
+    background: palevioletred;
+    margin-left: 10px;
+    border-radius: 10px;
+    float: left;
+    margin-top: 20px;
+}
+.oppo1{
+    
+    width: 380px;
+    height: 150px;
+    background: rgb(160, 255, 157);
+    margin-left: 40px;
+    border-radius: 10px;
+  float: left;
+  margin-top: 20px;
+}
+.ok{
+    margin-left: 10px;
+}
+.gg{
+    color: blue;
+    border: 1px solid black;
+    background: rgb(131, 193, 250) ;
+}
+

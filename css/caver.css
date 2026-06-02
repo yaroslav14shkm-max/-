@@ -1,0 +1,639 @@
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: lightblue;
+}
+.box{
+    width: 1200px;
+    height: 1500px;
+    border: 1px solid ;
+    margin: 0 auto;
+}
+nav{
+    width: 1200px;
+    height: 70px;
+    background: white;
+    border-radius: 30px;
+    text-align: center;
+    margin: 0 auto;
+
+}
+.box5{
+    width: 50px;
+    height: 50px;
+    float: left;
+}
+.box55 h3{
+    float: left;
+    line-height: 70px;
+}
+nav img{
+    width: 40px;
+    height: 40px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+
+.po{
+    width:1150px ;
+    border-radius: 15px;
+    background: rgb(255, 255, 255);
+    margin: 25px auto;
+    
+    padding: 5px;
+    
+ }
+.box55{
+    float: left;
+
+}
+.box33{
+    width: 240px;
+    height: 200px;
+    background: white;
+    border-radius: 10%;
+    float: left;
+    margin-left: 40px;
+    margin-top: 40px;
+    padding: 4px
+}
+.gg{
+    color: blue;
+    border: 1px solid black;
+    background: rgb(131, 193, 250) ;
+}
+a{
+   display: block;
+   padding: 5px 10px;
+    height: 27px;
+  
+    border: 1px solid black;
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    float: right;
+    border-radius: 20px;
+    margin-left: 10px;
+    text-align: center;
+    margin-top: 15px;
+    margin-right: 10px;
+}
+.qw{
+ background: rgb(179, 218, 255);;
+      border-left: 3px solid blue;
+      width: 1140px;
+   margin-top: 10px;
+   margin-left: 5px;
+   padding: 15px;
+   border-radius: 5px;
+
+}
+
+ .ai-hero {
+      background: linear-gradient(135deg, #0f0c29, #1e1b4b, #1a3a5c);
+      color: white;
+      border-radius: 16px;
+      padding: 2.5rem 2rem;
+      text-align: center;
+      margin-bottom: 1.25rem
+    }
+
+    .ai-hero h1 {
+      font-size: 30px;
+      font-weight: 700;
+      margin-bottom: .5rem
+    }
+
+    .ai-hero p {
+      font-size: 14px;
+      opacity: .85;
+      margin-bottom: 1rem;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto
+    }
+
+    .badge-ai {
+      display: inline-block;
+      background: rgba(100, 180, 255, .18);
+      border: 1px solid rgba(100, 180, 255, .35);
+      color: #a8d8ff;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      border-radius: 20px;
+      padding: 4px 14px;
+      margin-bottom: .75rem
+    }
+
+    /* ===== SPLIT CARD ===== */
+    .split-card {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 1.25rem
+    }
+
+    .split-half {
+      padding: 1.5rem
+    }
+
+    .split-half h4 {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: .75rem;
+      display: flex;
+      align-items: center;
+      gap: 8px
+    }
+
+    .split-half ul {
+      padding: 0;
+      margin: 0
+    }
+
+
+    /* ===== THREAT CARDS ===== */
+    .threat-card {
+      background: white;
+      border: 1px solid #e5e7eb;
+      overflow: hidden;
+      margin-bottom: 1rem
+    }
+
+    .threat-header {
+      padding: 1.25rem 1.5rem 1rem;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid #f1f5f9
+    }
+
+    .threat-header .icon-wrap {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0
+    }
+
+    .threat-header h3 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #111827;
+      margin: 0
+    }
+
+    .threat-header p {
+      font-size: 12px;
+      color: #6b7280;
+      margin: 2px 0 0
+    }
+
+    .threat-body {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 0
+    }
+
+    .threat-col {
+      padding: 1.25rem 1.5rem;
+      border-right: 1px solid #f1f5f9
+    }
+
+    .threat-col:last-child {
+      border-right: none
+    }
+
+    .threat-col-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: .75rem;
+      padding-bottom: 6px;
+      border-bottom: 2px solid green;
+      
+    }
+
+    .threat-col p,
+    .threat-col li {
+      font-size: 13px;
+      color: #374151;
+      line-height: 1.6
+    }
+
+    .threat-col ul {
+      padding: 0;
+      margin: 0
+    }
+
+    .threat-col ul li {
+      padding: 3px 0;
+      display: flex;
+      gap: 6px
+    }
+
+    .example-pill {
+      display: inline-block;
+      padding: 6px 10px;
+      font-size: 12px;
+      line-height: 1.5;
+      margin-top: 8px;
+      background: yellow;
+      color: red;
+      border: 3px solid orange;
+      border-radius: 5px;
+    }
+
+    /* ===== AI SHIELD TABLE ===== */
+    .shield-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px
+    }
+
+    .shield-table thead tr {
+      background: #f8fafc
+    }
+
+    .shield-table th {
+      padding: 10px 14px;
+      text-align: left;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: .5px;
+      color: #374151;
+      border-bottom: 2px solid #e5e7eb
+    }
+
+    .shield-table td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #f1f5f9;
+      color: #374151;
+      vertical-align: top
+    }
+
+    .shield-table tr:last-child td {
+      border-bottom: none
+    }
+
+    .shield-table tr:hover td {
+      background: #fafbff
+    }
+
+    .shield-table .icon-cell {
+      font-size: 18px;
+      width: 36px
+    }
+
+    .shield-badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 600
+    }
+
+    .shield-badge.high {
+      background: #d1fae5;
+      color: #065f46
+    }
+
+    .shield-badge.med {
+      background: #fef3c7;
+      color: #92400e
+    }
+
+    /* ===== DETECT GRID ===== */
+    .detect-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 1.25rem
+    }
+
+    .detect-card {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 14px;
+      overflow: hidden
+    }
+
+    .detect-card-header {
+      padding: .9rem 1.1rem .75rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1px solid #f1f5f9
+    }
+
+    .detect-card-header .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0
+    }
+
+    .detect-card-header h4 {
+      font-size: 14px;
+      font-weight: 700;
+      margin: 0;
+      color: #111827
+    }
+
+    .detect-card-body {
+      padding: .9rem 1.1rem
+    }
+
+    .detect-step {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 8px;
+      align-items: flex-start
+    }
+
+    .detect-step:last-child {
+      margin-bottom: 0
+    }
+
+    .detect-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 700;
+      color: white;
+      flex-shrink: 0;
+      margin-top: 1px
+    }
+
+    .detect-step p {
+      font-size: 13px;
+      color: #374151;
+      line-height: 1.5;
+      margin: 0
+    }
+
+    .detect-step strong {
+      font-weight: 600;
+      color: #111827
+    }
+
+    /* ===== QUIZ ===== */
+    .quiz-wrap {
+      background: linear-gradient(135deg, #0f172a, #1e3a5f);
+      color: white;
+      border-radius: 16px;
+      padding: 1.5rem;
+      margin-bottom: 1.25rem
+    }
+
+    .quiz-wrap h3 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: .25rem
+    }
+
+    .quiz-wrap .sub {
+      font-size: 13px;
+      opacity: .7;
+      margin-bottom: 1.25rem
+    }
+
+    .quiz-prog {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 1.25rem
+    }
+
+    .quiz-prog-dot {
+      height: 4px;
+      flex: 1;
+      border-radius: 2px;
+      background: rgba(255, 255, 255, .2);
+      transition: background .3s
+    }
+
+    .quiz-prog-dot.done {
+      background: #34d399
+    }
+
+    .quiz-prog-dot.active {
+      background: #60a5fa
+    }
+
+    .quiz-q-text {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: .9rem;
+      line-height: 1.5
+    }
+
+    .quiz-opts {
+      display: flex;
+      flex-direction: column;
+      gap: 7px
+    }
+
+    .quiz-opt {
+      background: rgba(255, 255, 255, .08);
+      border: 1px solid rgba(255, 255, 255, .15);
+      color: white;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-size: 13px;
+      cursor: pointer;
+      text-align: left;
+      transition: background .15s;
+      line-height: 1.4
+    }
+
+    .quiz-opt:hover {
+      background: rgba(255, 255, 255, .15)
+    }
+
+    .quiz-opt.correct {
+      background: rgba(52, 211, 153, .25);
+      border-color: #34d399
+    }
+
+    .quiz-opt.wrong {
+      background: rgba(239, 68, 68, .25);
+      border-color: #f87171
+    }
+
+    .quiz-feedback {
+      margin-top: 10px;
+      font-size: 13px;
+      min-height: 18px;
+      line-height: 1.5
+    }
+
+    .quiz-next-btn {
+      margin-top: 12px;
+      background: #185FA5;
+      border: none;
+      color: white;
+      border-radius: 8px;
+      padding: 8px 18px;
+      font-size: 13px;
+      cursor: pointer;
+      display: none;
+      font-weight: 600
+    }
+
+    .quiz-next-btn:hover {
+      background: #1a6fbd
+    }
+
+    .quiz-result {
+      text-align: center;
+      padding: .5rem 0
+    }
+
+    .quiz-result .big {
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: .25rem
+    }
+
+    .quiz-result .label {
+      font-size: 14px;
+      opacity: .8;
+      margin-bottom: 1rem
+    }
+
+    .quiz-result button {
+      background: #185FA5;
+      border: none;
+      color: white;
+      border-radius: 8px;
+      padding: 8px 20px;
+      font-size: 13px;
+      cursor: pointer;
+      font-weight: 600
+    }
+
+    /* ===== STAT CARDS ===== */
+    .stat-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 1.25rem
+    }
+
+    .stat-card {
+      background: white;
+      border: 1px solid #e5e7eb;
+      padding: 1.1rem;
+      text-align: center;
+      border-radius: 10px;
+    }
+
+    .stat-num {
+      font-size: 26px;
+      font-weight: 800;
+      margin-bottom: 4px;
+     
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: #6b7280;
+      line-height: 1.4
+    }
+
+    /* ===== HIGHLIGHT BOX ===== */
+    .highlight-box {
+      background: #e8f1fb;
+      border-left: 4px solid #185FA5;
+      padding: 1rem 1.1rem;
+      border-radius: 0 10px 10px 0;
+      margin-top: 1rem
+    }
+
+    .highlight-box p {
+      font-size: 13px;
+      color: #1e3a5f;
+      line-height: 1.6;
+      margin: 0
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media(max-width:640px) {
+
+      .split-card,
+      .threat-body,
+      .detect-grid,
+      .stat-row {
+        grid-template-columns: 1fr
+      }
+
+      .split-half.danger {
+        border-right: none;
+        border-bottom: 1px solid #fecaca
+      }
+
+      .threat-col {
+        border-right: none;
+        border-bottom: 1px solid #f1f5f9
+      }
+
+      .threat-col:last-child {
+        border-bottom: none
+      }
+    }
+    .start123{
+      color: red;
+    }
+    .start213{
+      color: rgb(29, 29, 255);
+    }
+    .start321{
+      color: rgb(0, 255, 106);
+    }
+     .threat-col-title1 {
+      color: blue;
+      border-bottom: 3px solid blue;
+     }
+      .threat-col-title2 {
+      color: rgb(255, 0, 0);
+      border-bottom: 3px solid red;
+     }
+     .smart1489{
+       color: red;
+    
+     }
+     .smart1488{
+        color: rgb(0, 191, 0);
+
+     }
+     
+     
+     .threat-col-title{
+       color: green;
+     }
+     .cvf1490{
+      list-style-type: none;
+     }
+     .cvf1490::before{
+        content: "•";
+        color: red;
+        font-size: 17px;
+     }

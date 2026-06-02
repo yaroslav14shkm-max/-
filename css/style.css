@@ -1,0 +1,183 @@
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: lightblue;
+}
+.box{
+    width: 1200px;
+    height: 1500px;
+    border: 1px solid ;
+    margin: 0 auto;
+}
+nav{
+    width: 1200px;
+    height: 70px;
+    background: white;
+    border-radius: 30px;
+    text-align: center;
+    margin: 0 auto;
+
+}
+.box5{
+    width: 50px;
+    height: 50px;
+    float: left;
+}
+.box55 h3{
+    float: left;
+    line-height: 70px;
+}
+nav img{
+    width: 40px;
+    height: 40px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+
+.po{
+    width:1150px ;
+    border-radius: 15px;
+    background: rgb(255, 255, 255);
+    margin: 25px auto;
+    
+    padding: 5px;
+    
+ }
+.box55{
+    float: left;
+
+}
+.box33{
+    width: 240px;
+    height: 200px;
+    background: white;
+    border-radius: 10%;
+    float: left;
+    margin-left: 40px;
+    margin-top: 40px;
+    padding: 4px
+}
+
+a{
+   display: block;
+   padding: 5px 10px;
+    height: 27px;
+  
+    border: 1px solid black;
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    float: right;
+    border-radius: 20px;
+    margin-left: 10px;
+    text-align: center;
+    margin-top: 15px;
+    margin-right: 10px;
+}
+.qw{
+ background: rgb(179, 218, 255);;
+      border-left: 3px solid blue;
+      width: 1140px;
+   margin-top: 10px;
+   margin-left: 5px;
+   padding: 15px;
+   border-radius: 5px;
+
+}
+
+.gg{
+    color: blue;
+    border: 1px solid black;
+    background: rgb(131, 193, 250) ;
+}
+.minipeka{
+    
+}
+.cvfghh{
+
+}
+h3{
+    float: right;
+}
+header{
+    width: 1200px;
+    height: 200px;
+    margin: 0 auto;
+    margin-top: 20px;
+    color: white;
+    border-radius: 30px;
+    padding-top: 10px;
+    
+        background: linear-gradient(to left ,rgb(77, 77, 255),rgb(95, 255, 167));
+}
+.er{
+margin-left: 10px;
+}
+h2{
+
+    margin-top: 20px;
+}
+.rrr{
+    margin-top: 250px;
+    width: 1200px;
+   height: 700px;
+}
+.text{
+    margin-top: 50px;
+}
+.oop{
+ margin-left: 5px;
+}
+.ggh{
+    text-align: center;
+    color: white;
+    font-size: 20px;
+}
+h4{
+    font-size: 30px;
+    text-align: center;
+}
+.oop{
+    margin-left: 10px;
+    margin-top: 20px;
+    
+}
+.g{
+    font-size: 20px;
+    text-align: center;
+
+}
+button{
+    width: 150px;
+    height: 30px;
+    background: white;
+    border-radius: 10px;
+    color: blue;
+    border: none;
+   margin-left: 520px;
+margin-top: 20px;}
+.cfgg{
+    text-align: center;
+    font-size: 19px;
+    margin-top: 30px;
+}
+
+
+
+.lo{
+    width: 380px;
+    height: 170px;
+    background: rgb(255, 255, 255);
+    float: left;
+    margin-left: 15px;
+    border-radius: 10px;
+}
+.freeedit{
+    font-size: 14px;
+    text-align: center;
+    margin-top: 20px;
+}
